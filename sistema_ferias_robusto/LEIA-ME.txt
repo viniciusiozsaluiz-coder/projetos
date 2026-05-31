@@ -1,0 +1,26 @@
+CONTROLE DE FÉRIAS PRO
+
+LOGIN INICIAL
+Usuário: admin
+Senha: admin123
+
+NOVIDADES DESTA VERSÃO
+- Barra de pesquisa no topo do sistema.
+- Pesquisa por matrícula ou nome do funcionário.
+- Campo Matrícula no cadastro de funcionário.
+- Matrícula aparece nas férias, no Excel e no PDF.
+- Alertas de entrada em férias, retorno próximo e férias vencidas.
+- Painel demonstrativo com totais.
+- Exportação para Excel e PDF.
+
+COMO RODAR
+1. Extraia a pasta do ZIP.
+2. Clique duas vezes em INSTALAR_E_RODAR.bat.
+3. Entre com o login inicial.
+
+COMO GERAR EXE
+Clique em GERAR_EXE.bat.
+O executável será criado na pasta dist.
+
+OBSERVAÇÃO
+Se já existir banco ferias.db antigo, o sistema atualiza automaticamente e cria matrícula padrão MAT0001, MAT0002 etc. para funcionários já cadastrados.
